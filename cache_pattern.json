@@ -1,10 +1,10 @@
 {
-  "headline": "Over the last 7 days, my energy dropped steadily while my period got heavier, and I started feeling dizzy when I stand up, so I'd like to talk about whether this pattern is worth checking.",
+  "headline": "Over the past 7 days, my energy fell from 7 to 3 while my period got heavy and I started feeling dizzy, foggy, and losing more hair, so I'd like to talk about what might be going on.",
   "why": [
-    "My energy fell from 7 out of 10 on Dec 6 to 3 out of 10 on Dec 12, and my brain fog went from none to mild to \"bad\" on the last 3 days (Dec 10-12).",
-    "My period was heavy or very heavy for 5 days in a row (Dec 8-12), including 2 very heavy days (Dec 10-11). On 4 of those days (Dec 9-12), I felt dizzy when standing and my hair shedding went from \"some\" to \"a lot.\"",
-    "I only took my supplement on 3 of the 7 days and ate no iron-rich food on 3 days (Dec 7, 9 and 11). My sleep also slipped from 7.5 hours to about 6, so I know that could be part of why I feel tired too."
+    "My energy dropped almost every day, from 7 out of 10 on Dec 6 to 3 out of 10 on Dec 12, and my brain fog went from none to bad on the last 3 days (Dec 10-12).",
+    "My period was heavy or very heavy for 5 days in a row (Dec 8-12), and on 4 of those days (Dec 9-12) I felt dizzy when standing up and noticed a lot of hair shedding.",
+    "I only took my supplement on 3 of 7 days and ate no iron-rich food on 3 days (Dec 7, 9, and 11), and my sleep slipped from 7.5 hours to about 6 hours or less by the end of the week."
   ],
-  "ask_for": "I will ask whether it makes sense to check my iron stores with a ferritin test, not just a basic blood count, and whether my heavy periods should be looked into. I will bring this log with me so we can go through it together.",
+  "ask_for": "I will ask if my iron levels should be checked, including a ferritin test (which shows stored iron) and not just a basic blood count. I will also ask if my heavy periods should be looked into, and whether my shorter sleep could be adding to how tired I feel.",
   "disclaimer": "This tool spots patterns worth discussing with your doctor. It is not medical advice and does not diagnose."
 }
