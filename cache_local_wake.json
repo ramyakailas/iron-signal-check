@@ -1,37 +1,37 @@
 [
   {
-    "name": "Wake County Women's Health Clinic (Family Planning Clinic), Clinic F",
-    "type": "health department",
-    "cost": "Check the link",
-    "how": "Call (919) 250-3913 (Sunnybrook Road, Raleigh, NC 27610, Mon-Fri 8am-5pm) to book a well woman exam, and ask if they can check your iron stores. Iron tests are not listed in their services.",
-    "url": "https://mentalhealth.networkofcare.org/Wake-nc/services/agency?pid=WakeCountyHealthDepartmentWomensClinics_1458_2_0"
-  },
-  {
-    "name": "Apex Family Medicine",
-    "type": "community clinic",
-    "cost": "Check the link",
-    "how": "Call 919-362-5201. They are in Apex, NC 27502, offer primary care and women's health, and have an on-site lab.",
-    "url": "https://www.wakemed.org/sites/default/files/pdf/Regulatory/Free_clinics_community_health_centers_Wake_county.pdf"
-  },
-  {
-    "name": "Horizon Health Center",
-    "type": "community clinic",
-    "cost": "Check the link",
-    "how": "Call 919-743-3315. They are in Raleigh, NC 27610 and offer primary medical care and OB/GYN care, where you can ask about a ferritin test.",
-    "url": "https://www.wakemed.org/sites/default/files/pdf/Regulatory/Free_clinics_community_health_centers_Wake_county.pdf"
-  },
-  {
     "name": "TestWell Ferritin Test",
     "type": "lab, no doctor needed",
-    "cost": "From $21.49 plus a $6 lab processing fee (from $27.49 all-in). No insurance needed.",
-    "how": "Order online, then get your blood drawn at a Quest or Labcorp. No fasting needed, and results post in 1-3 business days.",
+    "cost": "From $21.49 plus a $6 lab processing fee ($27.49 all-in). No insurance needed.",
+    "how": "Order online with no doctor visit, then get your blood drawn at a Quest or Labcorp lab. No fasting needed, and results post in 1\u20133 business days.",
     "url": "https://www.test-well.com/tests/ferritin"
   },
   {
     "name": "HealthLabs Ferritin Test",
     "type": "lab, no doctor needed",
     "cost": "$29. Not billed to insurance. HSA/FSA cards accepted.",
-    "how": "Order online, then visit one of their 4,500+ labs. Most tests need no appointment, and most results come in 1-3 days.",
+    "how": "Order online, then visit a nearby lab. No appointment is needed for most tests, no fasting is needed, and most results come in 1\u20133 days.",
     "url": "https://www.healthlabs.com/ferritin-testing"
+  },
+  {
+    "name": "Request A Test \u2013 Iron Blood Test (Garner, NC)",
+    "type": "lab, no doctor needed",
+    "cost": "Iron Panel (Ferritin, Iron, TIBC, Transferrin, Hemoglobin): $99 for Lab 1 or $104 for Lab 2.",
+    "how": "Buy the iron panel on the site, then go to one of the lab locations listed for Garner.",
+    "url": "https://requestatest.com/testing/iron-blood-test/north-carolina/garner"
+  },
+  {
+    "name": "Apex Family Medicine",
+    "type": "community clinic",
+    "cost": "Check the link",
+    "how": "Call 919-362-5201 to ask about a visit. This clinic in Apex, NC lists women's health care and an on-site lab.",
+    "url": "https://www.wakemed.org/sites/default/files/pdf/Regulatory/Free_clinics_community_health_centers_Wake_county.pdf"
+  },
+  {
+    "name": "Capital Care Collaborative Referral Line (Wake County non-profit primary care providers)",
+    "type": "community clinic",
+    "cost": "Check the link",
+    "how": "Call 919-792-3676 to be connected with a non-profit primary care provider in Wake County who can talk with you about testing.",
+    "url": "https://www.wake.gov/departments-government/public-health/health-clinics"
   }
 ]

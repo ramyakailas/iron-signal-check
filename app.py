@@ -172,6 +172,8 @@ def doctor_summary(week, read, sources, places=None):
         "Sections: What I've noticed (dates and counts from her log), What I'm taking, "
         "Why I'm asking (cite only the sources below as [1], [2], [3]), "
         "What I'd like to ask about.\n"
+        "Output only the note itself, starting with the heading '# Note for my doctor'. "
+        "No message to me before or after it.\n"
         f"End with this line exactly: \"{DISCLAIMER}\"\n\n"
         f"Her check-ins:\n{json.dumps(week['checkIns'], indent=2)}\n\n"
         f"Pattern read:\n{json.dumps(read, indent=2)}\n\n"
@@ -181,7 +183,9 @@ def doctor_summary(week, read, sources, places=None):
         prompt += ("\n\nAdd a short last section, 'Where I can get tested locally', listing these "
                    "options by name with their links, adding nothing new:\n"
                    + json.dumps(places, indent=2))
-    return ask_claude(SYSTEM, prompt)
+    note = ask_claude(SYSTEM, prompt)
+    start = note.find("# ")  # drop anything written before the note's first heading
+    return note[start:] if start > 0 else note
 
 
 def summary_cache_path(county):
@@ -273,15 +277,40 @@ st.html('<div class="hero"><div class="kicker">For women in the Triangle</div>'
         '<div class="steps"><span>1 · Log your week</span><span>2 · See your signals</span>'
         '<span>3 · Find a test nearby</span></div></div>')
 
+st.sidebar.html(f"""
+<style>
+.side-brand {{border-radius:20px; padding:16px; color:#fff; margin-bottom:6px;
+  background:linear-gradient(135deg,#9A3412,#C2410C 55%,#DB2777);}}
+.side-brand b {{font-family:'Varela Round','Nunito Sans',sans-serif; font-size:1.15rem; display:block;}}
+.side-brand span {{font-size:.8rem; opacity:.92;}}
+.side-h {{text-transform:uppercase; letter-spacing:.12em; font-size:.7rem; font-weight:800; color:{T['muted']}; margin:14px 0 6px;}}
+.side-card {{background:{T['surface']}; border:1px solid {T['line']}; border-radius:16px; padding:12px 14px;
+  font-size:.82rem; line-height:1.5; color:{T['ink']};}}
+.side-card code {{font-size:.75rem;}}
+.side-chips {{display:flex; flex-wrap:wrap; gap:6px; margin-top:6px;}}
+.side-chips span {{background:{T['line']}; border-radius:999px; padding:3px 9px; font-size:.74rem; font-weight:600;}}
+</style>
+<div class="side-brand"><b>Iron Signal Check</b><span>A week of signals, a note for your doctor.</span></div>
+<div class="side-h">Demo settings</div>
+""")
 offline = st.sidebar.toggle(
     "Offline demo (use saved results)",
     help="Uses the last good Claude and Tavily results saved on this laptop.",
 )
-county = st.sidebar.selectbox("Your county", COUNTIES)
-st.sidebar.write(f"Model: `{MODEL}` · local research: `{RESEARCH_MODEL}`")
-st.sidebar.write("Health guidance limited to: " + ", ".join(TRUSTED_DOMAINS))
-st.sidebar.caption("Local testing options come from an open web search, "
-                   "so check details with the clinic or lab.")
+county = st.sidebar.selectbox("My county", COUNTIES)
+st.sidebar.html(f"""
+<div class="side-h">How it works</div>
+<div class="side-card">
+  <b>Claude</b> reads your week and writes the note to your doctor.
+  <div class="side-chips"><span>Fable 5.2 · reading</span><span>Opus 5.5 · local research</span></div>
+</div>
+<div class="side-h">Trusted sources</div>
+<div class="side-card">Health guidance comes only from
+  <div class="side-chips">{''.join(f'<span>{d}</span>' for d in TRUSTED_DOMAINS)}</div>
+</div>
+<div class="side-h">Local testing</div>
+<div class="side-card">Places come from a live <b>Tavily</b> web search. Check details with the clinic or lab before you go.</div>
+""")
 
 if "week" not in st.session_state:
     st.session_state.week = None
@@ -553,6 +582,52 @@ def places_grid(places):
     st.html(PLACES_CSS + '<div class="places">' + "".join(place_card(p) for p in places) + "</div>")
 
 
+# ---- "What to ask at your appointment": numbered question tiles with source chips ----
+ASK_CSS = """
+<style>
+.ask-card {border-radius:26px; padding:22px; margin:8px 0 6px; color:#2B1D14;
+  background:linear-gradient(150deg,#FFF3C4 0%,#FFE0D1 55%,#D3F3EC 100%);
+  box-shadow:0 12px 32px rgba(154,52,18,.14); animation:rise .5s ease-out both;}
+.ask-card .kicker {text-transform:uppercase; letter-spacing:.14em; font-size:.74rem; font-weight:700; color:#9A3412;}
+.ask-card h3 {margin:.3rem 0 .2rem; font-family:'Varela Round','Nunito Sans',sans-serif; font-size:1.4rem; color:#2B1D14;}
+.ask-card .intro {margin:0 0 14px; font-size:.9rem; color:#6B4F3F;}
+.ask-list {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px;}
+.ask-q {background:rgba(255,255,255,.78); border-radius:18px; padding:14px 14px 12px; display:flex; gap:12px;
+  transition:transform .15s ease-out, box-shadow .15s ease-out;}
+.ask-q:hover {transform:translateY(-2px); box-shadow:0 8px 18px rgba(154,52,18,.12);}
+.ask-q .n {flex:none; width:30px; height:30px; border-radius:50%; background:#C2410C; color:#fff;
+  font-weight:800; display:flex; align-items:center; justify-content:center; font-size:.9rem;}
+.ask-q b {display:block; font-size:.95rem; line-height:1.35; margin-bottom:4px;}
+.ask-q p {margin:0 0 8px; font-size:.84rem; line-height:1.45; color:#4A3428;}
+.cite {display:inline-block; margin-right:4px; padding:2px 8px; border-radius:999px; font-size:.72rem; font-weight:700;
+  background:#0F766E; color:#fff; text-decoration:none;}
+.cite:hover {background:#115E59;}
+.ask-sources {margin-top:14px; display:flex; flex-wrap:wrap; gap:8px; font-size:.8rem;}
+.ask-sources a {background:rgba(255,255,255,.85); color:#2B1D14; text-decoration:none; border-radius:999px;
+  padding:6px 12px; font-weight:600;}
+.ask-sources a:hover {background:#fff;}
+@media (max-width: 640px) {.ask-list {grid-template-columns:1fr;}}
+@media (prefers-reduced-motion: reduce) {.ask-card {animation:none;} .ask-q {transition:none;}}
+</style>
+"""
+
+
+def ask_card_html(card, sources):
+    links = {c["n"]: c["url"] for c in card.get("sources", [])}
+    qs = ""
+    for i, q in enumerate(card["questions"], 1):
+        cites = "".join(f'<a class="cite" href="{html.escape(links[n])}" target="_blank" rel="noopener" '
+                        f'aria-label="Source {n}">Source {n}</a>' for n in q["cite"] if n in links)
+        qs += (f'<div class="ask-q"><span class="n">{i}</span><div><b>{html.escape(q["ask"])}</b>'
+               f'<p>{html.escape(q["why"])}</p>{cites}</div></div>')
+    src = "".join(f'<a href="{html.escape(s["url"])}" target="_blank" rel="noopener">{i}. {html.escape(s["title"])} ↗</a>'
+                  for i, s in enumerate(sources, 1))
+    st.html(ASK_CSS + '<div class="ask-card"><div class="kicker">Bring this with you</div>'
+            f'<h3>{html.escape(card["title"])}</h3><p class="intro">{html.escape(card["intro"])}</p>'
+            f'<div class="ask-list">{qs}</div>'
+            + (f'<div class="ask-sources">{src}</div>' if src else "") + "</div>")
+
+
 def reveal_card(read):
     why = "".join(f"<li>{html.escape(p)}</li>" for p in read.get("why", [])[:3])
     st.html(STORY_CSS + '<div class="reveal"><div class="kicker">My week in signals · the takeaway</div>'
@@ -677,20 +752,9 @@ if read:
     reveal_card(read)
 
     sources = st.session_state.get("sources", [])
-    if sources:
-        st.markdown("**Trusted sources**")
-        for s in sources:
-            st.markdown(f"- [{s['title']}]({s['url']})")
-
     card = load_cache(ASK_CARD_FILE)
     if card:
-        links = {c["n"]: c["url"] for c in card.get("sources", [])}
-        with st.container(border=True):
-            st.markdown(f"**{card['title']}**")
-            st.caption(card["intro"])
-            for i, q in enumerate(card["questions"], 1):
-                cites = " ".join(f"[[{n}]]({links[n]})" for n in q["cite"] if n in links)
-                st.markdown(f"{i}. **{q['ask']}**  \n{q['why']} {cites}")
+        ask_card_html(card, sources)
     st.caption(read["disclaimer"])
 
     section_title(f"Where I can get tested · {county} County",
@@ -720,7 +784,7 @@ if read:
         places_grid([p for p in local["list"] if p.get("name") and p.get("url")])
         st.caption("Found live from local sources. Check details with the clinic or lab before you go.")
 
-    if st.button("Make my doctor summary", width="stretch"):
+    if st.button("Make my doctor summary", type="primary", width="stretch"):
         with st.spinner("Writing your one-page summary…"):
             try:
                 if offline:
@@ -736,10 +800,14 @@ if read:
         st.session_state.summary = summary
 
     if st.session_state.get("summary"):
-        st.divider()
-        st.markdown(st.session_state.summary)
-        st.download_button("Download summary", st.session_state.summary,
-                           file_name="doctor-summary.md", mime="text/markdown")
+        section_title("My note for the doctor", f"One page to print or hand over · {county} County")
+        st.html("<style>.st-key-doctor_note h1{font-size:1.5rem !important; margin:.2rem 0 .4rem}"
+                ".st-key-doctor_note h2{font-size:1.1rem !important; margin:1rem 0 .3rem; color:#C2410C}"
+                ".st-key-doctor_note p, .st-key-doctor_note li{font-size:.95rem; line-height:1.55}</style>")
+        with st.container(border=True, key="doctor_note"):
+            st.markdown(st.session_state.summary)
+        st.download_button("Download my note", st.session_state.summary,
+                           file_name="doctor-summary.md", mime="text/markdown", width="stretch")
 
 st.markdown("---")
 st.caption(DISCLAIMER)
