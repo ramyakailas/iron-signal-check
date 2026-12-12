@@ -1,0 +1,90 @@
+{
+  "title": "What to ask at your appointment",
+  "intro": "General questions to bring to your doctor. They are not a diagnosis.",
+  "questions": [
+    {
+      "ask": "Should I get a ferritin test along with a complete blood count (CBC)?",
+      "why": "Heavy periods are one reason providers check ferritin, and iron-deficiency anemia is diagnosed with a CBC, hemoglobin, iron and ferritin tests.",
+      "cite": [
+        2,
+        3
+      ],
+      "evidence": [
+        "They’ll also order a test if you’re at risk for iron deficiency due to pregnancy, heavy menstrual bleeding or certain health conditions",
+        "your doctor will order a blood test to check your complete blood count (CBC), hemoglobin levels, blood iron levels, and ferritin levels"
+      ]
+    },
+    {
+      "ask": "Do I need to fast before the blood draw?",
+      "why": "For a ferritin-only test you can usually eat as normal, but other tests on the same sample may need fasting.",
+      "cite": [
+        1
+      ],
+      "evidence": [
+        "If your blood sample is being tested only for ferritin, you can eat and drink as usual before the test. If your blood sample will be used for other tests, you might need to fast for a time before the test."
+      ]
+    },
+    {
+      "ask": "What is your lab's normal range, and where does my number fall?",
+      "why": "Normal ranges differ from lab to lab, and your report shows that lab's range.",
+      "cite": [
+        2
+      ],
+      "evidence": [
+        "Labs may have different reference ranges for normal ferritin levels."
+      ]
+    },
+    {
+      "ask": "If my ferritin is low, how will we find out why?",
+      "why": "Low ferritin means low iron stores. Heavy periods are one cause of iron loss, and follow-up blood tests often come next.",
+      "cite": [
+        1,
+        2,
+        3
+      ],
+      "evidence": [
+        "If your ferritin level is low, your health care professional will work to find the cause.",
+        "If you have a low ferritin level test result, your provider will likely order additional blood tests.",
+        "Heavy menstrual periods or bleeding during childbirth"
+      ]
+    },
+    {
+      "ask": "If I need more iron, what are my options, and how long does it take to work?",
+      "why": "Iron pills are the most common treatment and often take three to six months. IV iron is sometimes used and works faster.",
+      "cite": [
+        3
+      ],
+      "evidence": [
+        "This is the most common treatment for iron-deficiency anemia. It often takes three to six months to restore your iron levels.",
+        "It often takes only one or a few sessions to restore your iron levels."
+      ]
+    },
+    {
+      "ask": "Which symptoms mean I should call you sooner?",
+      "why": "More serious iron-deficiency anemia can cause shortness of breath or chest pain.",
+      "cite": [
+        3
+      ],
+      "evidence": [
+        "More serious iron-deficiency anemia may cause common symptoms of anemia, such as tiredness, shortness of breath, or chest pain."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Ferritin test - Mayo Clinic",
+      "url": "https://www.mayoclinic.org/tests-procedures/ferritin-test/about/pac-20384928"
+    },
+    {
+      "n": 2,
+      "title": "Ferritin Test: Levels & Test Results - Cleveland Clinic",
+      "url": "https://my.clevelandclinic.org/health/diagnostics/17820-ferritin-test"
+    },
+    {
+      "n": 3,
+      "title": "Anemia - Iron-Deficiency Anemia | NHLBI, NIH",
+      "url": "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    }
+  ]
+}

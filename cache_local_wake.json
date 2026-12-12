@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Wake County Health & Human Services: Family Planning Clinic (Women's Health Clinic - Clinic F)",
+    "type": "health department",
+    "cost": "Check the link",
+    "how": "Call (919) 250-3913 (Sunnybrook Road, Raleigh, NC 27610; Mon-Fri 8am-5pm). Well woman exams are offered, but the source does not list ferritin testing, so ask whether they can check it.",
+    "url": "https://mentalhealth.networkofcare.org/Wake-nc/services/agency?pid=WakeCountyHealthDepartmentWomensClinics_1458_2_0"
+  },
+  {
+    "name": "Apex Family Medicine",
+    "type": "community clinic",
+    "cost": "Check the link",
+    "how": "Call 919-362-5201 (Apex, NC 27502). It offers primary care, women's health and an on-site lab.",
+    "url": "https://www.wakemed.org/sites/default/files/pdf/Regulatory/Free_clinics_community_health_centers_Wake_county.pdf"
+  },
+  {
+    "name": "TestWell Ferritin Test",
+    "type": "lab, no doctor needed",
+    "cost": "$21.49 at Quest or $25.99 at Labcorp, plus a $6 lab processing fee",
+    "how": "Order online with no doctor's visit or insurance needed. Get your blood drawn at Quest or Labcorp. No fasting is needed, and results post in 1-3 business days.",
+    "url": "https://www.test-well.com/tests/ferritin"
+  },
+  {
+    "name": "MDsave Ferritin Test (North Carolina)",
+    "type": "other",
+    "cost": "$25 to $42 in North Carolina",
+    "how": "Compare and buy a ferritin test online. Check the link for locations near you.",
+    "url": "https://www.mdsave.com/procedures/ferritin/d786f4c4/north-carolina"
+  },
+  {
+    "name": "Empirical Health Ferritin Blood Test (North Carolina)",
+    "type": "other",
+    "cost": "$190 for ferritin plus 100+ other biomarkers",
+    "how": "Blood is drawn at 20+ lab locations across North Carolina. Check the link for sites near you.",
+    "url": "https://www.empirical.health/tests/ferritin/north-carolina"
+  }
+]

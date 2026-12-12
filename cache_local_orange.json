@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Orange County Health Department Medical Clinic",
+    "type": "health department",
+    "cost": "Sliding fee scale based on family size and income if you do not have insurance",
+    "how": "Call (919) 245-2400 for an appointment and ask if they can order a ferritin test. An older listing says adults must apply.",
+    "url": "https://www.orangecountync.gov/921/Primary-Care-Sick-Care"
+  },
+  {
+    "name": "Carrboro Community Health Center",
+    "type": "community clinic",
+    "cost": "Sliding scale based on income. Accepts Medicaid, Medicare, insurance, underinsured, and uninsured.",
+    "how": "Lists primary care, women's health, and lab services. Check the link for how to make an appointment.",
+    "url": "https://getgovtgrants.com/where-can-i-find-a-free-dental-clinic-in-north-carolina"
+  },
+  {
+    "name": "TestWell Ferritin Test",
+    "type": "lab, no doctor needed",
+    "cost": "$21.49 at Quest or $25.99 at Labcorp, plus a $6 lab processing fee",
+    "how": "Order online with no doctor visit or insurance needed, then get your blood drawn at a Quest or Labcorp. No fasting needed, and results come in 1 to 3 business days.",
+    "url": "https://www.test-well.com/tests/ferritin"
+  },
+  {
+    "name": "MDsave Ferritin Test (North Carolina)",
+    "type": "other",
+    "cost": "$25 to $42 in North Carolina",
+    "how": "Prepay for a ferritin test online. Check the link for nearby locations and whether a doctor's order is needed.",
+    "url": "https://www.mdsave.com/procedures/ferritin/d786f4c4/north-carolina"
+  },
+  {
+    "name": "Empirical Health Ferritin Blood Test (North Carolina)",
+    "type": "other",
+    "cost": "$190 for ferritin plus 100+ other markers",
+    "how": "Blood is drawn at 20+ lab locations across North Carolina. Check the link to sign up and find a location.",
+    "url": "https://www.empirical.health/tests/ferritin/north-carolina"
+  }
+]

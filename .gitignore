@@ -1,0 +1,13 @@
+# Secrets: never commit
+.streamlit/secrets.toml
+
+# Raw pages saved by Tavily searches
+.tavily/
+
+# No longer used by the app
+cache_sources.json
+
+# Python and macOS clutter
+__pycache__/
+*.pyc
+.DS_Store
