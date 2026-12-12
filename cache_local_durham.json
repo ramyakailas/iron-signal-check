@@ -1,37 +1,37 @@
 [
   {
-    "name": "TestWell \u2013 Ferritin Test",
+    "name": "TestWell (Ferritin Test)",
     "type": "lab, no doctor needed",
     "cost": "$21.49 at Quest or $25.99 at Labcorp, plus a $6 lab processing fee. No insurance needed.",
-    "how": "Order online, then get your blood drawn at a Quest or Labcorp site. No doctor visit or fasting needed, and results come in 1\u20133 business days.",
+    "how": "Order online, then get your blood drawn at a Quest or Labcorp lab. No fasting is needed, and results come in 1\u20133 business days.",
     "url": "https://www.test-well.com/tests/ferritin"
   },
   {
-    "name": "Free community clinic for uninsured patients in Durham (name: Check the link)",
-    "type": "community clinic",
-    "cost": "Free for uninsured patients",
-    "how": "Lab tests are among the services offered. Check the link for how to sign up for an appointment.",
-    "url": "https://enlacelatinonc.org/en/Community-clinic-offers-free-services-to-uninsured-patients-in-Durham"
+    "name": "MDsave (Ferritin Test, North Carolina)",
+    "type": "lab, no doctor needed",
+    "cost": "$25 to $42 in North Carolina",
+    "how": "Pay for the test online ahead of time, then go to a lab listed on the site. Check the link for which labs are near Durham.",
+    "url": "https://www.mdsave.com/procedures/ferritin/d786f4c4/north-carolina"
   },
   {
-    "name": "AFC Urgent Care Southpoint",
-    "type": "other",
-    "cost": "Check the link",
-    "how": "This urgent care has walk-in and same-day appointments and on-site lab services. Call (919) 551-2000 or register online.",
-    "url": "https://www.afcurgentcare.com/southpoint/patient-services/on-site-labs"
-  },
-  {
-    "name": "Request A Test \u2013 Durham",
-    "type": "other",
-    "cost": "Check the link",
-    "how": "Same-day blood testing in Durham, with results in as little as 1 day.",
+    "name": "Request A Test (Durham)",
+    "type": "lab, no doctor needed",
+    "cost": "Check the link. The source only says 'affordable.'",
+    "how": "Order a blood test online. Same-day testing is offered, with results in as little as 1 day.",
     "url": "https://requestatest.com/testing/blood-test/north-carolina/durham"
   },
   {
-    "name": "MDsave \u2013 Ferritin Test in North Carolina",
-    "type": "other",
-    "cost": "$25 to $42 in North Carolina",
-    "how": "Compare prices and book a ferritin test online at a North Carolina location.",
-    "url": "https://www.mdsave.com/procedures/ferritin/d786f4c4/north-carolina"
+    "name": "Durham County Department of Public Health",
+    "type": "health department",
+    "cost": "Family Planning Clinic fees use a sliding scale up to 250% of the federal poverty level (from a 2010 guide). The source does not say if a ferritin test is offered.",
+    "how": "Call the main line at 919-560-7800 or the Family Planning Clinic at 919-560-7631 and ask if they can check iron stores (ferritin).",
+    "url": "https://dconc.gov/Public-Health/About-Us/Contact-Public-Health"
+  },
+  {
+    "name": "Free community clinic in Durham (the clinic's name is in the article)",
+    "type": "community clinic",
+    "cost": "Free for uninsured patients",
+    "how": "Read the article to find the clinic's name and how to make an appointment. Lab tests are listed as a service, but ferritin is not named, so ask when you call.",
+    "url": "https://enlacelatinonc.org/en/Community-clinic-offers-free-services-to-uninsured-patients-in-Durham"
   }
 ]

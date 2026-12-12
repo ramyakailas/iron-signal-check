@@ -1,37 +1,37 @@
 [
   {
-    "name": "Wake County Health & Human Services: Family Planning Clinic (Women's Health Clinic - Clinic F)",
+    "name": "Wake County Women's Health Clinic (Family Planning Clinic), Clinic F",
     "type": "health department",
     "cost": "Check the link",
-    "how": "Call (919) 250-3913 (Sunnybrook Road, Raleigh, NC 27610; Mon-Fri 8am-5pm). Well woman exams are offered, but the source does not list ferritin testing, so ask whether they can check it.",
+    "how": "Call (919) 250-3913 (Sunnybrook Road, Raleigh, NC 27610, Mon-Fri 8am-5pm) to book a well woman exam, and ask if they can check your iron stores. Iron tests are not listed in their services.",
     "url": "https://mentalhealth.networkofcare.org/Wake-nc/services/agency?pid=WakeCountyHealthDepartmentWomensClinics_1458_2_0"
   },
   {
     "name": "Apex Family Medicine",
     "type": "community clinic",
     "cost": "Check the link",
-    "how": "Call 919-362-5201 (Apex, NC 27502). It offers primary care, women's health and an on-site lab.",
+    "how": "Call 919-362-5201. They are in Apex, NC 27502, offer primary care and women's health, and have an on-site lab.",
+    "url": "https://www.wakemed.org/sites/default/files/pdf/Regulatory/Free_clinics_community_health_centers_Wake_county.pdf"
+  },
+  {
+    "name": "Horizon Health Center",
+    "type": "community clinic",
+    "cost": "Check the link",
+    "how": "Call 919-743-3315. They are in Raleigh, NC 27610 and offer primary medical care and OB/GYN care, where you can ask about a ferritin test.",
     "url": "https://www.wakemed.org/sites/default/files/pdf/Regulatory/Free_clinics_community_health_centers_Wake_county.pdf"
   },
   {
     "name": "TestWell Ferritin Test",
     "type": "lab, no doctor needed",
-    "cost": "$21.49 at Quest or $25.99 at Labcorp, plus a $6 lab processing fee",
-    "how": "Order online with no doctor's visit or insurance needed. Get your blood drawn at Quest or Labcorp. No fasting is needed, and results post in 1-3 business days.",
+    "cost": "From $21.49 plus a $6 lab processing fee (from $27.49 all-in). No insurance needed.",
+    "how": "Order online, then get your blood drawn at a Quest or Labcorp. No fasting needed, and results post in 1-3 business days.",
     "url": "https://www.test-well.com/tests/ferritin"
   },
   {
-    "name": "MDsave Ferritin Test (North Carolina)",
-    "type": "other",
-    "cost": "$25 to $42 in North Carolina",
-    "how": "Compare and buy a ferritin test online. Check the link for locations near you.",
-    "url": "https://www.mdsave.com/procedures/ferritin/d786f4c4/north-carolina"
-  },
-  {
-    "name": "Empirical Health Ferritin Blood Test (North Carolina)",
-    "type": "other",
-    "cost": "$190 for ferritin plus 100+ other biomarkers",
-    "how": "Blood is drawn at 20+ lab locations across North Carolina. Check the link for sites near you.",
-    "url": "https://www.empirical.health/tests/ferritin/north-carolina"
+    "name": "HealthLabs Ferritin Test",
+    "type": "lab, no doctor needed",
+    "cost": "$29. Not billed to insurance. HSA/FSA cards accepted.",
+    "how": "Order online, then visit one of their 4,500+ labs. Most tests need no appointment, and most results come in 1-3 days.",
+    "url": "https://www.healthlabs.com/ferritin-testing"
   }
 ]

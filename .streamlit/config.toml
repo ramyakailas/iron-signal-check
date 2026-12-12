@@ -1,0 +1,13 @@
+# Warm "sunset" theme. Burnt orange is the action colour (white text 5.2:1);
+# red is kept for the urgent-care warning only. Light and dark follow the visitor's setting.
+[theme.light]
+primaryColor = "#C2410C"
+backgroundColor = "#FFF7ED"
+secondaryBackgroundColor = "#FFEAD5"
+textColor = "#2B1D14"
+
+[theme.dark]
+primaryColor = "#C2410C"
+backgroundColor = "#1C1310"
+secondaryBackgroundColor = "#2B1E18"
+textColor = "#FBEFE6"
